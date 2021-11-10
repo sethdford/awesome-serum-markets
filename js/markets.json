@@ -1342,5 +1342,11 @@
     "address": "3y19brFAFeP6fJo2qTihcSj191kAX2JPrB4xS3pSSZXk",
     "programId": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
     "deprecated": false
+  },
+  {
+    "name": "GOFX/USDC",
+    "address": "2wgi2FabNsSDdb8dke9mHFB67QtMYjYa318HpSqyJLDD",
+    "programId": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+    "deprecated": false
   }
 ]
