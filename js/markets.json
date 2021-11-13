@@ -1348,5 +1348,17 @@
     "address": "2wgi2FabNsSDdb8dke9mHFB67QtMYjYa318HpSqyJLDD",
     "programId": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
     "deprecated": false
+  },
+  {
+    "name": "CRY/USDC",
+    "address": "H3e7YziokpHJfFAMAy2PK6sNph72f38P1ELd5TUQaocv",
+    "programId": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+    "deprecated": false
+  },
+  {
+    "name": "CRY/USDT",
+    "address": "ESmbZckdRFv1F8aJ9CfcAsQ9JQchCVgXMEd2UimcujHU",
+    "programId": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+    "deprecated": false
   }
 ]
